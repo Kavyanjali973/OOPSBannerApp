@@ -4,4 +4,8 @@
     {
         System.out.println("OOPS");
     }
+<<<<<<< HEAD
+=======
+    
+>>>>>>> cf42bba (Initial commit: Project setup with .gitignore)
 }
